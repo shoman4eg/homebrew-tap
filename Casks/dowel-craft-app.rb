@@ -1,9 +1,9 @@
 cask "dowel-craft-app" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.7.0"
-  sha256 arm:   "2c4545188869e13a741bcee2b2fb37042e0d740f4aa5975c450a0985e99db622",
-         intel: "3434b4d8ac11f15e8b05bf478e731fea52caec3e09e19481d71729d650bf2750"
+  version "0.7.1"
+  sha256 arm:   "b302c45fdeae51ad2926d2587a3019890ae31257a85020568fd920d6aa78d62e",
+         intel: "593d4e669d7a205264dc2ef3b6b2f50cafbb36ea347129fe97929dc85af89684"
 
   url "https://github.com/shoman4eg/dowelcraft/releases/download/v#{version}/dowel-craft-macos-#{arch}.tar.gz"
   name "Dowel Craft"
