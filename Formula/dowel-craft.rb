@@ -1,24 +1,24 @@
 class DowelCraft < Formula
   desc "Cabinet furniture design: parts, sheet cutting, drilling, drawings"
   homepage "https://github.com/shoman4eg/dowelcraft"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.7.1/dowel-craft-macos-arm64.tar.gz"
-      sha256 "b302c45fdeae51ad2926d2587a3019890ae31257a85020568fd920d6aa78d62e"
+      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.8.0/dowel-craft-macos-arm64.tar.gz"
+      sha256 "91ddc5fa73f056e000c129ec4c1ec2b751bc5cb58b82894d7e2f2a279f0f90f2"
     end
     on_intel do
-      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.7.1/dowel-craft-macos-x86_64.tar.gz"
-      sha256 "593d4e669d7a205264dc2ef3b6b2f50cafbb36ea347129fe97929dc85af89684"
+      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.8.0/dowel-craft-macos-x86_64.tar.gz"
+      sha256 "c78de921accecf52e16efc2e2d39ea539291d0316d073a2d21beaffaa07fd00e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.7.1/dowel-craft-linux-x86_64.tar.gz"
-      sha256 "ec5f97aa0e46b7d496d70a3f9cd951c8f48dd95cc3fadea11c26992614336a42"
+      url "https://github.com/shoman4eg/dowelcraft/releases/download/v0.8.0/dowel-craft-linux-x86_64.tar.gz"
+      sha256 "7ffa6ad4bbeb25841e32955239fcbca26d2acf55fe2ca9807e25b4288e45f010"
     end
   end
 
